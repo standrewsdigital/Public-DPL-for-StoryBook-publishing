@@ -1,3 +1,5 @@
+@use "../variables/main-colors" as colours;
+
 // navbox
 .navbox {
   display: block; // because it's an <a>
@@ -6,7 +8,7 @@
 
   text-decoration: none; // remove underline
   color: inherit; // don't force link blue
-  background: $white;
+  background: colours.$white;
   border: 1px solid #d8d8d8;
 
   &:hover {
@@ -18,7 +20,7 @@
   }
 
   &:focus-visible {
-    outline: 3px solid $orange-primary;
+    outline: 3px solid colours.$orange-primary;
     outline-offset: 3px;
   }
 
