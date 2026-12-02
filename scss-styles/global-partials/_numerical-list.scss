@@ -60,8 +60,7 @@
 	}
 }
 
-@media screen and (max-width: map-get($breakpoints, 'xs')) {
-
+@media screen and (max-width: map.get($breakpoints, 'xs')) {
 	.numerical-list {
 		&.no-counter {
 			.list-group-item {
