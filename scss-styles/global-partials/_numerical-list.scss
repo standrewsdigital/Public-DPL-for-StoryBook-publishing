@@ -1,3 +1,4 @@
+@use "sass:map";
 @use "variables";
 
 .numerical-list {
@@ -51,7 +52,7 @@
 
 			.item-badge {
 				display: inline;
-				background-color: $light-grey-1;
+				background-color: variables.$light-grey-1;
 				padding: 0.25rem 0.5rem;
 				font-size: 0.9rem;
 				border-radius: 5px;
@@ -60,7 +61,7 @@
 	}
 }
 
-@media screen and (max-width: map.get($breakpoints, 'xs')) {
+@media screen and (max-width: map.get(variables.$breakpoints, 'xs')) {
 	.numerical-list {
 		&.no-counter {
 			.list-group-item {
