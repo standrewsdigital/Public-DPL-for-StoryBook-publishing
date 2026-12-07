@@ -5,10 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Comments</title>
-    <link rel="stylesheet" href="../../compiled-css/main.css">
-    <link rel="stylesheet" href="../../compiled-css/comments.css">
+    <link rel="stylesheet" href="../../scss-styles/main.scss">
+    <link rel="stylesheet" href="../../scss-styles/comments.scss">
 </head>
 
+<body>
 <header class="container">
     <div class="row">
         <div class="col col-12-lg col-12-xxs header-content">
@@ -24,7 +25,7 @@
         <ul class="col col-6-md comment-list">
             <li class="comment">
                 <div class="meta">
-                    <div class="image"><img class="image" src="../../assets/profile-small.jpg" alt="Anonymous"></div>
+                    <div class="image"><img src="../../assets/profile-small.jpg" alt="Anonymous"></div>
                     <div class="meta-group">
                         <div class="meta-author">Anonymous</div>
                         <div class="meta-date">31 September 2018</div>
@@ -49,7 +50,7 @@
         <ul class="col col-6-md comment-list">
             <li class="comment">
                 <div class="meta">
-                    <a class="image" href="" tabindex="-1"><img src="../../assets/female-001-small.jpg" class="image"
+                    <a class="image" href="" tabindex="-1"><img src="../../assets/female-001-small.jpg"
                             alt="Sophia Adams"></a>
                     <div class="meta-group">
                         <div class="meta-author"><a href="#">Sophia Adams</a></div>
@@ -75,7 +76,7 @@
         <ul class="col col-6-md comment-list">
             <li class="comment">
                 <div class="meta">
-                    <a class="image" href="" tabindex="-1"><img class="image" src="../../assets/male-004-small.jpg"
+                    <a class="image" href="" tabindex="-1"><img src="../../assets/male-004-small.jpg"
                             alt="Professor Timothy Mooney"></a>
                     <div class="meta-group">
                         <div class="meta-author"><a href="#">Professor Timothy Mooney</a></div>
@@ -89,47 +90,47 @@
                         voluptate velit esse cium.</p>
                 </div>
                 <a href="#" class="btn">Reply</a>
+                <ul class="replies">
+                    <li class="comment reply">
+                        <div class="meta">
+                            <a class="image" href="" tabindex="-1"><img src="../../assets/female-001-small.jpg"
+                                    alt="Sophia Adams"></a>
+                            <div class="meta-group">
+                                <div class="meta-author"><a href="#">Sophia Adams</a></div>
+                                <div class="meta-date">31 September 2018</div>
+                            </div>
+                        </div>
+                        <div class="content">
+                            <p>Fusce sollicitudin consectetur cursus. Curabitur non ultricies libero. In dapibus metus quis
+                                justo ornare ullamcorper. Sed aliquet, tellus vitae imperdiet maximus, diam neque maximus
+                                lacus, et venenatis elit tortor id tortor. In molestie sapien sed dolor lacinia consectetur.
+                                Maecenas laoreet finibus tellus, in viverra felis.</p>
+                            <p>Donec ornare ipsum arcu, ac placerat nulla ullamcorper id. Sed sit amet hendrerit libero.
+                                Fusce sed consectetur felis, sit amet ullamcorper nulla. Pellentesque mauris tortor,
+                                eleifend ut sodales id, vestibulum sed nulla. In aliquet erat at arcu malesuada vehicula
+                                quis in felis. Pellentesque porta felis eu magna pharetra, at sagittis turpis porta. Donec
+                                euismod, felis at blandit feugiat, est turpis luctus felis, id feugiat nisl purus vel dolor.
+                                Cras fermentum tincidunt purus.</p>
+                        </div>
+                    </li>
+                    <li class="comment reply">
+                        <div class="meta">
+                            <a class="image" href="" tabindex="-1"><img src="../../assets/male-004-small.jpg"
+                                    alt="Professor Timothy Mooney"></a>
+                            <div class="meta-group">
+                                <div class="meta-author"><a href="#">Professor Timothy Mooney</a></div>
+                                <div class="meta-date">1 October 2018</div>
+                            </div>
+                        </div>
+                        <div class="content">
+                            <p>Proin vitae dolor tempus, tincidunt nulla ac, porttitor libero.</p>
+                        </div>
+                    </li>
+                </ul>
             </li>
-            <ul class="replies">
-                <li class="comment reply">
-                    <div class="meta">
-                        <a class="image" href="" tabindex="-1"><img src="../../assets/female-001-small.jpg"
-                                class="image" alt="Sophia Adams"></a>
-                        <div class="meta-group">
-                            <div class="meta-author"><a href="#">Sophia Adams</a></div>
-                            <div class="meta-date">31 September 2018</div>
-                        </div>
-                    </div>
-                    <div class="content">
-                        <p>Fusce sollicitudin consectetur cursus. Curabitur non ultricies libero. In dapibus metus quis
-                            justo ornare ullamcorper. Sed aliquet, tellus vitae imperdiet maximus, diam neque maximus
-                            lacus, et venenatis elit tortor id tortor. In molestie sapien sed dolor lacinia consectetur.
-                            Maecenas laoreet finibus tellus, in viverra felis.</p>
-                        <p>Donec ornare ipsum arcu, ac placerat nulla ullamcorper id. Sed sit amet hendrerit libero.
-                            Fusce sed consectetur felis, sit amet ullamcorper nulla. Pellentesque mauris tortor,
-                            eleifend ut sodales id, vestibulum sed nulla. In aliquet erat at arcu malesuada vehicula
-                            quis in felis. Pellentesque porta felis eu magna pharetra, at sagittis turpis porta. Donec
-                            euismod, felis at blandit feugiat, est turpis luctus felis, id feugiat nisl purus vel dolor.
-                            Cras fermentum tincidunt purus.</p>
-                    </div>
-                </li>
-                <li class="comment reply">
-                    <div class="meta">
-                        <a class="image" href="" tabindex="-1"><img src="../../assets/male-004-small.jpg" class="image"
-                                alt="Professor Timothy Mooney"></a>
-                        <div class="meta-group">
-                            <div class="meta-author"><a href="#">Professor Timothy Mooney</a></div>
-                            <div class="meta-date">1 October 2018</div>
-                        </div>
-                    </div>
-                    <div class="content">
-                        <p>Proin vitae dolor tempus, tincidunt nulla ac, porttitor libero.</p>
-                    </div>
-                </li>
-            </ul>
             <li class="comment">
                 <div class="meta">
-                    <div class="image"><img src="../../assets/profile-small.jpg" class="image" alt="Trevor Main"></div>
+                    <div class="image"><img src="../../assets/profile-small.jpg" alt="Trevor Main"></div>
                     <div class="meta-group">
                         <div class="meta-author"><a href="#">Trevor main</a></div>
                         <div class="meta-date">3 October 2018</div>
@@ -144,7 +145,7 @@
             </li>
             <li class="comment">
                 <div class="meta">
-                    <a class="image" href="" tabindex="-1"><img src="../../assets/profile-small.jpg" class="image"
+                    <a class="image" href="" tabindex="-1"><img src="../../assets/profile-small.jpg"
                             alt="Mia Sikorski"></a>
                     <div class="meta-group">
                         <div class="meta-author"><a href="#">Mia Sikorski</a></div>
@@ -158,27 +159,27 @@
                         diam, at interdum augue lacus sit amet nunc.</p>
                 </div>
                 <a href="#" class="btn">Reply</a>
-            </li>
-            <ul class="replies">
-                <li class="comment reply">
-                    <div class="meta">
-                        <a class="image" href="" tabindex="-1"><img src="../../assets/female-001-small.jpg"
-                                class="image" alt="Sophia Adams"></a>
-                        <div class="meta-group">
-                            <div class="meta-author"><a href="#">Sophia Adams</a></div>
-                            <div class="meta-date">11 October 2018</div>
+                <ul class="replies">
+                    <li class="comment reply">
+                        <div class="meta">
+                            <a class="image" href="" tabindex="-1"><img src="../../assets/female-001-small.jpg"
+                                    alt="Sophia Adams"></a>
+                            <div class="meta-group">
+                                <div class="meta-author"><a href="#">Sophia Adams</a></div>
+                                <div class="meta-date">11 October 2018</div>
+                            </div>
                         </div>
-                    </div>
-                    <div class="content">
-                        <p>Mauris eget leo quis dui condimentum consectetur eget in lorem. Quisque rutrum ultrices
-                            ligula, vitae tincidunt justo faucibus nec. Donec in odio tristique, rhoncus ipsum eu,
-                            imperdiet dui. Mauris a risus nec arcu lacinia auctor a sed nisi. Cras sed risus a ligula
-                            viverra auctor quis eget tellus. Vestibulum ut lacinia velit, ultrices finibus felis. Mauris
-                            iaculis nisl velit, eget gravida nisi varius nec. Donec vel lorem libero. Fusce at
-                            scelerisque sapien.</p>
-                    </div>
-                </li>
-            </ul>
+                        <div class="content">
+                            <p>Mauris eget leo quis dui condimentum consectetur eget in lorem. Quisque rutrum ultrices
+                                ligula, vitae tincidunt justo faucibus nec. Donec in odio tristique, rhoncus ipsum eu,
+                                imperdiet dui. Mauris a risus nec arcu lacinia auctor a sed nisi. Cras sed risus a ligula
+                                viverra auctor quis eget tellus. Vestibulum ut lacinia velit, ultrices finibus felis. Mauris
+                                iaculis nisl velit, eget gravida nisi varius nec. Donec vel lorem libero. Fusce at
+                                scelerisque sapien.</p>
+                        </div>
+                    </li>
+                </ul>
+            </li>
         </ul>
     </div>
 </div>
