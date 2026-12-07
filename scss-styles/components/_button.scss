@@ -12,6 +12,55 @@
  * supported-icons list.
  */
 
+// Keep existing button class names while choosing appropriate Material Symbols.
+$button-icons: (
+  "pdf": "picture_as_pdf",
+  "zip": "folder_zip",
+  "word": "description",
+  "edit": "edit",
+  "folder": "folder",
+  "person": "person",
+  "mail": "mail",
+  "delete": "delete",
+  "home": "home",
+  "menu": "menu",
+  "settings": "settings",
+  "pin": "push_pin",
+  "schedule": "schedule",
+  "date": "calendar_today",
+  "chevron_right": "chevron_right",
+  "chevron_left": "chevron_left",
+  "chevron_down": "expand_more",
+  "download": "download"
+);
+
+// Keep a single weight setting for the action and dropdown chevrons.
+$button-chevron-weight: 600;
+
+// Keep regular icons at their current weight; chevrons can request more weight.
+@mixin material-button-icon($size: 1.25em, $weight: 400) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  inline-size: 1em;
+  block-size: 1em;
+  color: inherit;
+  font-family: "Material Symbols Outlined", sans-serif;
+  font-size: $size;
+  font-style: normal;
+  font-weight: $weight;
+  font-synthesis: none;
+  font-feature-settings: "liga";
+  font-variation-settings: "FILL" 0, "wght" $weight, "GRAD" 0, "opsz" 20;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  direction: ltr;
+}
+
 // Button colour, size and action options.
 @mixin options() {
   // Colour options:
@@ -88,10 +137,11 @@
   // Action buttons.
   &.action {
     font-weight: bold;
-    position: relative;
     text-align: left;
-    padding-bottom: calc(0.5em - 2px);
+    border: 1px solid colors.$blue-25-shade;
     border-bottom: 3px solid colors.$blue-25-shade;
+    padding-top: calc(0.5em - 1px);
+    padding-bottom: calc(0.5em - 3px);
 
     // Colour options for the action button’s bottom border.
     @each $color, $shade in (
@@ -104,54 +154,22 @@
       "white": colors.$blue-25-shade
     ) {
       &.#{$color} {
-        border: 1px solid $shade;
-        border-bottom: 3px solid $shade;
-
-        @if $color == "white" {
-          border: 1px solid $shade;
-          border-bottom: 3px solid $shade;
-          padding-top: 0.5em;
-          padding-bottom: calc(0.5em - 2px);
-        }
+        border-color: $shade;
       }
     }
 
-    // Add a Material Symbols chevron to action buttons.
+    // Give the chevron a fixed, centred box alongside the label.
     &::after {
+      @include material-button-icon($weight: $button-chevron-weight);
+
       content: "chevron_right";
-      font-family: "Material Symbols Outlined", sans-serif;
-      font-feature-settings: "liga";
-      font-variation-settings:
-        "FILL" 0,
-        "wght" 500,
-        "GRAD" 0,
-        "opsz" 24;
-      font-size: 1.4rem;
-      line-height: 1;
-      display: inline-block;
-      margin-left: 0.5rem;
-      margin-right: -0.5rem;
-      vertical-align: middle;
-      color: #fff;
-    }
-
-    &.lg {
-      &::after {
-        font-size: 1.7rem;
-      }
-    }
-
-    &.white::after {
-      color: colors.$blue-primary;
+      order: 2;
+      font-synthesis: weight;
     }
 
     &:active {
       border-color: var(--link-focus-background);
       text-decoration: none;
-
-      &::after {
-        color: #000;
-      }
     }
   }
 }
@@ -160,15 +178,16 @@
 .btn {
   @include options;
 
+  box-sizing: border-box;
   border: none;
   margin-bottom: 5px;
   padding: 0.5em 1em;
   text-decoration: none;
   text-underline-offset: 0.15em;
-  text-wrap: balance;
+  text-wrap: wrap;
   background-color: colors.$blue-primary;
   color: #fff;
-  font-family: "PT Sans", Arial, Helvetica, sans-serif;
+  font-family: var(--page-font-family, "PT Sans", Arial, Helvetica, sans-serif);
   font-size: 1rem;
   cursor: pointer;
   font-weight: bold;
@@ -176,7 +195,11 @@
   vertical-align: middle;
   touch-action: manipulation;
   line-height: 1.5;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 0.5em;
+  max-inline-size: 100%;
 
   &:hover {
     color: #fff;
@@ -186,7 +209,7 @@
   &:focus {
     color: #fff;
     background-color: colors.$blue-25-shade;
-    outline: 3px solid #FFB400;
+    outline: 3px solid colors.$orange-primary;
   }
 
   &:active {
@@ -197,25 +220,18 @@
 
 // --------- Icon Buttons -----------//
 .btn[class*="icon-"] {
+  padding-inline: 0.75em;
+
   &::before {
-    color: inherit;
-    float: right;
-    font-size: 1.3rem;
-    padding: 5px 0 0 8px;
-    line-height: 1rem;
-    font-family: "Material Symbols Outlined", sans-serif;
-    font-feature-settings: 'liga';
-    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    @include material-button-icon;
+
+    order: 1;
   }
 }
 
 // Generate icon button classes.
 @mixin generate-icon-classes($base-class, $icons) {
   @each $icon in $icons {
-    .btn.#{$base-class}-#{$icon} {
-      padding: 0.5rem;
-    }
-
     .#{$base-class}-#{$icon}::before {
       content: icons.get-icon-content($icon);
     }
@@ -227,64 +243,65 @@
   icons.$icons-list
 );
 
+// Refine the button glyphs without changing the global icon utilities.
+@each $name, $symbol in $button-icons {
+  .btn.icon-#{$name}::before {
+    content: $symbol;
+  }
+}
+
 // Dropdown list styles.
 .hover-drop-list {
+  --dpl-dropdown-angle: 0deg;
+  --dpl-dropdown-open-angle: 180deg;
+
   position: relative;
   display: inline-block;
+  max-inline-size: 100%;
 
-  &:not(.selected) {
-    &:hover {
-      .btn {
-        &::after {
-          rotate: 180deg;
-        }
-      }
+  @media (hover: hover) and (pointer: fine) {
+    &:not(.selected):hover {
+      --dpl-dropdown-angle: var(--dpl-dropdown-open-angle);
 
-      .drop-content {
+      > .drop-content {
         display: block;
       }
     }
   }
 
-  .btn {
+  > .btn {
     margin: 0;
 
     &::after {
+      @include material-button-icon(1.125em, $button-chevron-weight);
+
       content: "expand_more";
-      display: inline-block;
-      font-family: "Material Symbols Outlined", sans-serif;
-      font-feature-settings: 'liga';
-      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+      order: 2;
+      font-synthesis: weight;
       pointer-events: none;
-      font-size: 1.25rem;
-      line-height: 1;
       transition: transform 0.2s ease-in-out;
-      margin-left: 0.5rem;
-      vertical-align: middle;
+      transform: rotate(var(--dpl-dropdown-angle));
+      transform-origin: center;
     }
   }
 
-  // Animation for opening and closing the dropdown
-  @keyframes out {
-    from { max-height: 0%; }
-    to { max-height: 100%; }
-  }
-
-  // Styles for the dropdown content
-  .drop-content {
+  // Keep the original menu sizing and position without a positioning helper.
+  > .drop-content {
+    box-sizing: border-box;
     overflow: hidden;
     position: absolute;
     background-color: var(--page-background-color);
     min-width: 160px;
+    max-width: 100%;
     left: 0;
     z-index: 1000;
     display: none;
-    float: left;
-    max-width: 100%;
     padding: 0;
     margin: 0;
     list-style: none;
+    font-family: var(--page-font-family, "PT Sans", Arial, Helvetica, sans-serif);
     font-size: 1rem;
+    line-height: 1.5;
     text-align: left;
     border: 1px solid colors.$dark-grey-2;
     box-shadow: var(--dpl-shadow-default);
@@ -293,15 +310,23 @@
       a {
         display: block;
         padding: 0.5rem 1rem;
-        clear: both;
         font-weight: normal;
         line-height: 1.5;
         color: var(--page-text-color);
+        white-space: normal;
+        overflow-wrap: anywhere;
+        text-decoration: none;
 
-        &:hover {
+        &:hover,
+        &:focus-visible {
           background: var(--page-highlight-background-color);
           color: var(--page-text-color);
-          text-decoration: none;
+          text-decoration: underline;
+        }
+
+        &:focus-visible {
+          outline: 3px solid colors.$orange-primary;
+          outline-offset: -3px;
         }
 
         &:active {
@@ -316,33 +341,46 @@
     }
   }
 
+  &:has(> .btn[aria-expanded="true"]) > .drop-content {
+    display: block;
+  }
+
+  &.selected,
+  &:has(> .btn[aria-expanded="true"]),
+  &:has(> .drop-content.show) {
+    --dpl-dropdown-angle: var(--dpl-dropdown-open-angle);
+  }
+
   &.down > .drop-content {
     top: 100%;
   }
 
   &.up {
-    .btn::after {
-      rotate: 180deg;
-    }
+    --dpl-dropdown-angle: 180deg;
+    --dpl-dropdown-open-angle: 0deg;
 
     > .drop-content {
       bottom: 100%;
     }
 
-    &.selected .btn::after {
-      rotate: 0deg;
+    &.selected,
+    &:has(> .btn[aria-expanded="true"]),
+    &:has(> .drop-content.show) {
+      --dpl-dropdown-angle: var(--dpl-dropdown-open-angle);
     }
-  }
 
-  &.selected .btn::after {
-    rotate: 180deg;
+    @media (hover: hover) and (pointer: fine) {
+      &:not(.selected):hover {
+        --dpl-dropdown-angle: var(--dpl-dropdown-open-angle);
+      }
+    }
   }
 }
 
-.selected::after {
-  top: 0.6rem;
-  transform: rotate(135deg);
-  pointer-events: all;
+@media (prefers-reduced-motion: reduce) {
+  .hover-drop-list > .btn::after {
+    transition: none;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
