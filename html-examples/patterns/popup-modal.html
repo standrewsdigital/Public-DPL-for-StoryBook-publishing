@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <title>Popup modal</title>
 
-    <link rel="stylesheet" href="../../compiled-css/main.css">
-    <link rel="stylesheet" href="../../compiled-css/popup-modal.css">
+    <link rel="stylesheet" href="../../scss-styles/main.scss">
+    <link rel="stylesheet" href="../../scss-styles/popup-modal.scss">
 
-    <script src="../../scripts/modal.js" defer></script>
+    <script src="../../scripts/modal.js" type="module" defer></script>
 </head>
     <body>
 
@@ -49,13 +49,13 @@
                         </p>
 
 
-                        <dialog class="content-modal" data-link="#open-modal" role="dialog" closedby="any">
-                            <button class="btn btn-lg btn-primary close-dialog">Close <i class="fa fa-close"></i></button>
+                        <dialog class="content-modal" data-link="#open-modal" role="dialog" aria-label="Register your interest" closedby="any">
+                            <button type="button" class="btn lg close-dialog">Close <span class="material-icons-outlined" aria-hidden="true">close</span></button>
                             <p>Content</p>
                         </dialog>
 
-                        <dialog class="content-modal" data-link="#open-modal-2" role="dialog" closedby="any">
-                            <button class="btn btn-lg btn-primary close-dialog">Close <i class="fa fa-close"></i></button>
+                        <dialog class="content-modal" data-link="#open-modal-2" role="dialog" aria-label="Other modal" closedby="any">
+                            <button type="button" class="btn lg close-dialog">Close <span class="material-icons-outlined" aria-hidden="true">close</span></button>
                             <p>Content for the other modal</p>
                         </dialog>
                     </div>
