@@ -1,37 +1,44 @@
 @use '../variables/main-colors' as colors;
 
 .gallery {
-    .gallery-image-sm {
-        img {
-            cursor: pointer; // Change cursor to hand on hover
-        }
-    }
     figure {
         margin: 0;
+    }
 
-        // If videos aren't big enough to be full width on smaller screens
-        &:has(video) {
-            display: flex;
-            justify-content: center;
+    img,
+    video {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .gallery-thumbnail {
+        display: block;
+
+        &:focus-visible {
+            outline: 3px solid colors.$orange-primary;
+            outline-offset: 4px;
         }
+    }
 
-        video {
-            max-width: 100%;
-
-        }
+    .gallery-image-sm img {
+        cursor: pointer;
     }
 }
 
 .popup-image {
     &::backdrop {
-        background-color: rgba(15, 15, 17, 0.7);
+        background-color: rgb(15 15 17 / 70%);
     }
 
     &:modal {
         padding: 0;
         border: 5px solid colors.$light-blue-25-tint;
         border-radius: 10px;
-        box-shadow: rgba(50, 50, 93, 0.25) 0 50px 100px -20px, rgba(0, 0, 0, 0.3) 0 30px 60px -30px;
+        box-shadow:
+            rgb(50 50 93 / 25%) 0 50px 100px -20px,
+            rgb(0 0 0 / 30%) 0 30px 60px -30px;
         position: fixed;
         overflow: hidden;
         width: fit-content;
@@ -57,8 +64,8 @@
         padding: 0 3%;
 
         button {
-            color: #fff;
-            background-color: rgba(0, 0, 0, 0.5);
+            color: colors.$white;
+            background-color: rgb(0 0 0 / 50%);
             padding: 0.5rem;
             border: 2px solid colors.$white;
             border-radius: 50%;
@@ -90,7 +97,7 @@
         display: block;
         width: auto;
         height: auto;
-        max-width: calc(100vw - 3rem - 10px); // viewport minus margin and 5px borders
+        max-width: calc(100vw - 3rem - 10px);
         max-height: calc(100vh - 3rem - 50px);
         object-fit: contain;
     }
