@@ -4,11 +4,8 @@
 @use "variables/supported-icons";
 @use "variables/light-theme";
 @use "variables/dark-theme";
-
-
 @use "global-partials/mixins";
 @use "global-partials/align";
-
 @use "global-partials/border";
 @use "global-partials/bottom-navigation";
 @use "global-partials/breadcrumbs";
@@ -31,8 +28,6 @@
 @use "global-partials/variables";
 @use "global-partials/effects";
 @use "global-partials/responsive-embed";
-
-
 @use "components/accordion";
 @use "components/alert";
 @use "components/article-header";
@@ -64,7 +59,6 @@
 @use "components/paired-values-list";
 @use "components/panel";
 @use "components/popup-modal";
-
 @use "components/search-bar-with-section";
 @use "components/search-bar";
 @use "components/search-results";
@@ -73,5 +67,4 @@
 @use "components/tabs";
 @use "components/text-banner";
 @use "components/tile";
-
 @use "global-partials/bg-colors";
