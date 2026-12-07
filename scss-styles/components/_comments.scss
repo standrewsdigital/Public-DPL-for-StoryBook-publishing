@@ -1,16 +1,19 @@
-$color_1: #202024;
+$comment-text-color: #202024;
 
 .comment-list {
     list-style: none;
     margin: 0;
     padding: 0;
+
+    .replies {
+        list-style: none;
+        margin: calc(1.5vw + 1rem) 0 0;
+        padding: 0;
+    }
 }
 
-h2+.comment-list {
-    margin-top: calc(1vw + 1rem);
-}
-
-h3+.comment-list {
+h2 + .comment-list,
+h3 + .comment-list {
     margin-top: calc(1vw + 1rem);
 }
 
@@ -22,26 +25,18 @@ h3+.comment-list {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
-
-        >* {
-            margin-bottom: 1rem;
-        }
-    }
-
-    .replies {
-        list-style: none;
-        margin: calc(-1 * (1.5vw + 1rem)) 0 0 0;
-        padding: 0;
+        gap: 1rem;
+        margin-bottom: 1rem;
     }
 
     &.reply {
+        margin-bottom: 0;
         padding: 1rem;
         background: #f0f0f0;
 
         &:not(:last-child) {
             margin-bottom: calc(1.5vw + 1rem);
         }
-
     }
 
     .meta-group {
@@ -54,23 +49,21 @@ h3+.comment-list {
         height: 50px;
         width: 50px;
         overflow: hidden;
-        position: relative;
-        margin-right: 1rem;
 
         img {
-            position: absolute;
-            left: 50%;
-            top: 50%;
-            -webkit-transform: translate(-50%, -50%);
-            transform: translate(-50%, -50%);
+            display: block;
+            height: 100%;
+            object-fit: cover;
+            width: 100%;
         }
     }
 
     a.image {
         outline: 0;
 
-        &:active {
-            box-shadow: 0px 0px 0px 3px #ffb400;
+        &:active,
+        &:focus {
+            box-shadow: 0 0 0 3px #ffb400;
         }
 
         &:hover {
@@ -78,10 +71,11 @@ h3+.comment-list {
                 opacity: 0.8;
             }
         }
+    }
 
-        &:focus {
-            box-shadow: 0px 0px 0px 3px #ffb400;
-        }
+    .btn-tag:not(.btn) {
+        border: 1px solid #6a6a6b;
+        color: $comment-text-color;
     }
 
     .meta-author {
@@ -95,26 +89,8 @@ h3+.comment-list {
     }
 }
 
-.btn {
-    display: inline-block;
-    margin-bottom: 0;
-    font-weight: bold;
-    padding: 6px 12px;
-    text-decoration: none;
-}
-
-.btn-tag {
-    border: 1px solid #6a6a6b;
-    color: $color_1;
-}
-
-
-ul.replies {
-    list-style: none;
-}
-
-@media (min-width: 768px) {
-    .comment.replies {
+@media (width >= 768px) {
+    .comment-list .replies {
         margin-left: 48px;
     }
 }
