@@ -18,3 +18,56 @@
         border: none;
     }
 }
+
+.popup-modal-redesign {
+    .popup-modal-redesign-hero {
+        border-bottom: 4px solid colors.$light-blue-primary;
+    }
+
+    .content-modal:modal {
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        width: calc(100% - 2rem);
+        max-width: 46rem;
+        max-height: calc(100vh - 2rem);
+        max-height: calc(100dvh - 2rem);
+        padding: 0;
+        overflow: hidden;
+        overscroll-behavior: contain;
+        background-color: colors.$white;
+        color: var(--page-text-color);
+        border: 1px solid colors.$mid-grey-2;
+        border-radius: min(10px, 3vw);
+        box-shadow: var(--dpl-shadow-default);
+    }
+
+    .popup-modal-redesign-dialog-header {
+        display: flex;
+        gap: 1rem;
+        border-bottom: 1px solid colors.$mid-grey-2;
+    }
+
+    .popup-modal-redesign-dialog-title {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .close-dialog {
+        flex: 0 0 auto;
+        margin: 0;
+    }
+
+    .popup-modal-redesign-dialog-body {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        min-height: 0;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+
+        > * {
+            margin: 0;
+        }
+    }
+}
