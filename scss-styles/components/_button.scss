@@ -158,6 +158,11 @@ $button-chevron-weight: 600;
       }
     }
 
+    // The grey border needs a darker shade than the grey button background.
+    &.grey {
+      border-bottom-color: colors.$dark-grey-2;
+    }
+
     // Give the chevron a fixed, centred box alongside the label.
     &::after {
       @include material-button-icon($weight: $button-chevron-weight);
