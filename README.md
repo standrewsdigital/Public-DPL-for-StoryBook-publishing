@@ -764,7 +764,7 @@ node uploadToFtps.cjs
 - Use 2-space indentation in SCSS files
 - Use lowercase kebab-case for component class names. A component root is the component name, such as `.navbox`.
 - Name child elements by appending a hyphen and the child name, such as `.navbox-title` or `.navbox-title-text`. DPL does not use BEM and does not use `__` in class names.
-- Name component variants with a double hyphen, such as `.navbox--has-image`.
+- Name component variants with a double hyphen. Navbox image modifiers use `.navbox-has-image` and `.navbox-no-image`.
 - Name state classes with the `is-` prefix, such as `.video-transcript-panel.is-inline-expanded`. Prefer native state selectors such as `[open]` or `:focus-visible` when they express the state.
 - Preserve existing public classes and hooks when extending a component.
 - Use mixins for reusable patterns
