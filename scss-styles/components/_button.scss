@@ -1,5 +1,4 @@
 @use "sass:list";
-
 @use "../global-partials/border";
 @use "../variables/main-colors" as colors;
 @use "../variables/supported-icons" as icons;
@@ -89,7 +88,6 @@
   // Action buttons.
   &.action {
     font-weight: bold;
-    //color: white;
     position: relative;
     text-align: left;
     padding-bottom: calc(0.5em - 2px);
@@ -110,8 +108,6 @@
         border-bottom: 3px solid $shade;
 
         @if $color == "white" {
-          //background-color: #fff;
-          //color: colors.$blue-primary;
           border: 1px solid $shade;
           border-bottom: 3px solid $shade;
           padding-top: 0.5em;
@@ -123,10 +119,8 @@
     // Add a Material Symbols chevron to action buttons.
     &::after {
       content: "chevron_right";
-      font-family: "Material Symbols Outlined";
+      font-family: "Material Symbols Outlined", sans-serif;
       font-feature-settings: "liga";
-      -webkit-font-feature-settings: "liga";
-      -moz-font-feature-settings: "liga";
       font-variation-settings:
         "FILL" 0,
         "wght" 500,
@@ -155,7 +149,7 @@
       border-color: var(--link-focus-background);
       text-decoration: none;
 
-      &:after {
+      &::after {
         color: #000;
       }
     }
@@ -165,6 +159,7 @@
 // Default blue button with white text.
 .btn {
   @include options;
+
   border: none;
   margin-bottom: 5px;
   padding: 0.5em 1em;
@@ -208,10 +203,8 @@
     font-size: 1.3rem;
     padding: 5px 0 0 8px;
     line-height: 1rem;
-    font-family: 'Material Symbols Outlined';
+    font-family: "Material Symbols Outlined", sans-serif;
     font-feature-settings: 'liga';
-    -webkit-font-feature-settings: 'liga';
-    -moz-font-feature-settings: 'liga';
     font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
   }
 }
@@ -259,7 +252,7 @@
     &::after {
       content: "expand_more";
       display: inline-block;
-      font-family: 'Material Symbols Outlined';
+      font-family: "Material Symbols Outlined", sans-serif;
       font-feature-settings: 'liga';
       font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
       pointer-events: none;
@@ -276,7 +269,6 @@
     from { max-height: 0%; }
     to { max-height: 100%; }
   }
-
 
   // Styles for the dropdown content
   .drop-content {
@@ -329,7 +321,7 @@
   }
 
   &.up {
-    .btn:after {
+    .btn::after {
       rotate: 180deg;
     }
 
@@ -337,22 +329,15 @@
       bottom: 100%;
     }
 
-    &.selected .btn:after {
+    &.selected .btn::after {
       rotate: 0deg;
     }
   }
 
-  &.selected .btn:after {
+  &.selected .btn::after {
     rotate: 180deg;
   }
 }
-
-.selected:after {
-  top: 0.6rem;
-  transform: rotate(135deg);
-  pointer-events: all;
-}
-
 
 .selected::after {
   top: 0.6rem;
