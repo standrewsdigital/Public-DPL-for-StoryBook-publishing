@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla JavaScript data table</title>
+    <link rel="icon" href="../../assets/icons/crest.svg">
+    <link rel="stylesheet" href="../../scss-styles/main.scss">
+    <link rel="stylesheet" href="../../scss-styles/pagination.scss">
+    <link rel="stylesheet" href="../../scss-styles/data-table-vanilla.scss">
+    <script src="../../scripts/data-table-vanilla.js" defer></script>
+</head>
+<body>
+    <header class="container">
+        <div class="row">
+            <div class="col col-12-lg col-12-xxs header-content">
+                <img src="https://design.st-andrews.ac.uk/assets/images/university-of-st-andrews-logo-foundation.svg" alt="University of St Andrews Logo" class="logo">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="row">
+            <div class="col col-12-lg col-12-xxs main-content">
+                <h1>Data table (vanilla JavaScript)</h1>
+                <p>A progressive-enhancement data table with native HTML, DPL controls and no JavaScript dependencies.</p>
+
+                <section aria-labelledby="basic-table-heading">
+                    <h2 id="basic-table-heading">Sortable table</h2>
+                    <p>Select a column heading to sort it in ascending or descending order.</p>
+                    <div class="data-table-component" data-table-component>
+                        <div class="data-table-scroll" tabindex="0" aria-label="Undergraduate programmes. Scroll to view all columns.">
+                            <table class="data-table" data-sortable>
+                                <caption>Undergraduate programmes</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col" data-sort-type="text">Programme</th>
+                                        <th scope="col" data-sort-type="text">School</th>
+                                        <th scope="col" data-sort-type="number">Duration</th>
+                                        <th scope="col" data-sort-type="date">Typical start date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Biology</td>
+                                        <td>School of Biology</td>
+                                        <td>4 years</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Computer Science</td>
+                                        <td>School of Computer Science</td>
+                                        <td>4 years</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                    </tr>
+                                    <tr>
+                                        <td>English</td>
+                                        <td>School of English</td>
+                                        <td>4 years</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Geography</td>
+                                        <td>School of Geography and Sustainable Development</td>
+                                        <td>4 years</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                    </tr>
+                                    <tr>
+                                        <td>International Relations</td>
+                                        <td>School of International Relations</td>
+                                        <td>4 years</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Mathematics</td>
+                                        <td>School of Mathematics and Statistics</td>
+                                        <td>4 years</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section aria-labelledby="search-table-heading">
+                    <h2 id="search-table-heading">Searchable and sortable table</h2>
+                    <p>Search matches text in searchable columns. The contact links are not included in search.</p>
+                    <div class="data-table-component" data-table-component>
+                        <div class="data-table-scroll" tabindex="0" aria-label="University services. Scroll to view all columns.">
+                            <table class="data-table" data-sortable data-searchable>
+                                <caption>University service contacts</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col" data-sort-type="text">Service</th>
+                                        <th scope="col" data-sort-type="text">Location</th>
+                                        <th scope="col" data-sort-type="number">Opening hours per week</th>
+                                        <th scope="col" data-searchable="false" data-sortable="false">Contact</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Admissions</td>
+                                        <td>Old Burgh School</td>
+                                        <td>35</td>
+                                        <td><a href="mailto:admissions@st-andrews.ac.uk">Email admissions</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Careers Centre</td>
+                                        <td>1 St Katharine's West</td>
+                                        <td>30</td>
+                                        <td><a href="mailto:careers@st-andrews.ac.uk">Email careers</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Disability Support</td>
+                                        <td>17 Queens Gardens</td>
+                                        <td>32.5</td>
+                                        <td><a href="mailto:disability@st-andrews.ac.uk">Email support</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>IT Service Desk</td>
+                                        <td>University Library</td>
+                                        <td>40</td>
+                                        <td><a href="mailto:servicedesk@st-andrews.ac.uk">Email the Service Desk</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Money Advice</td>
+                                        <td>Students' Association</td>
+                                        <td>24</td>
+                                        <td><a href="mailto:moneyadvice@st-andrews.ac.uk">Email Money Advice</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Registry</td>
+                                        <td>University Office</td>
+                                        <td>35</td>
+                                        <td><a href="mailto:registry@st-andrews.ac.uk">Email Registry</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Student Services</td>
+                                        <td>90 North Street</td>
+                                        <td>32.5</td>
+                                        <td><a href="mailto:theasc@st-andrews.ac.uk">Email Student Services</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>University Library</td>
+                                        <td>North Street</td>
+                                        <td>98</td>
+                                        <td><a href="mailto:library@st-andrews.ac.uk">Email the Library</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section aria-labelledby="full-table-heading">
+                    <h2 id="full-table-heading">Fully featured table</h2>
+                    <p>Search, sort, resize columns, and page through programme information. Use the resize handles with a pointer or the arrow keys.</p>
+                    <p>Fees and graduate employment figures are illustrative examples, not current University data.</p>
+                    <div class="data-table-component" data-table-component>
+                        <div class="data-table-scroll" tabindex="0" aria-label="Programme information. Scroll to view all columns.">
+                            <table class="data-table data-table-wide" data-sortable data-searchable data-pagination data-page-size="5" data-page-size-selector data-page-size-options="5,10,20" data-resizable>
+                                <caption>Sample programme data, 2026</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col" data-sort-type="text">Programme</th>
+                                        <th scope="col" data-sort-type="text">School</th>
+                                        <th scope="col" data-sort-type="text">UCAS code</th>
+                                        <th scope="col" data-sort-type="number">Duration</th>
+                                        <th scope="col" data-sort-type="number">Example overseas tuition fee</th>
+                                        <th scope="col" data-sort-type="number">Example graduate employment</th>
+                                        <th scope="col" data-sort-type="date">Start date</th>
+                                        <th scope="col" data-searchable="false" data-sortable="false" data-resizable="false">Details</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Art History</td>
+                                        <td>School of Art History</td>
+                                        <td>V350</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="27000">£27,000 per year</td>
+                                        <td>92.4%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/art-history/">View Art History</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Biochemistry</td>
+                                        <td>School of Biology</td>
+                                        <td>C700</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="30300">£30,300 per year</td>
+                                        <td>95%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/biology/">View Biology</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Biology</td>
+                                        <td>School of Biology</td>
+                                        <td>C100</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="30300">£30,300 per year</td>
+                                        <td>94.8%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/biology/">View Biology</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Chemistry</td>
+                                        <td>School of Chemistry</td>
+                                        <td>F100</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="30300">£30,300 per year</td>
+                                        <td>91.2%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/chemistry/">View Chemistry</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Classical Studies</td>
+                                        <td>School of Classics</td>
+                                        <td>Q810</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="27000">£27,000 per year</td>
+                                        <td>90%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/classics/">View Classics</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Computer Science</td>
+                                        <td>School of Computer Science</td>
+                                        <td>G400</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="30300">£30,300 per year</td>
+                                        <td>97.1%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/computer-science/">View Computer Science</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Economics</td>
+                                        <td>School of Economics and Finance</td>
+                                        <td>L100</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="27000">£27,000 per year</td>
+                                        <td>93.6%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/economics/">View Economics</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>English</td>
+                                        <td>School of English</td>
+                                        <td>Q300</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="27000">£27,000 per year</td>
+                                        <td>89.7%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/english/">View English</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Environmental Earth Sciences</td>
+                                        <td>School of Earth and Environmental Sciences</td>
+                                        <td>F640</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="30300">£30,300 per year</td>
+                                        <td>88.5%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/earth-sciences/">View Earth Sciences</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Geography</td>
+                                        <td>School of Geography and Sustainable Development</td>
+                                        <td>L700</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="27000">£27,000 per year</td>
+                                        <td>90.8%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/geography/">View Geography</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>History</td>
+                                        <td>School of History</td>
+                                        <td>V100</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="27000">£27,000 per year</td>
+                                        <td>91.5%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/history/">View History</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>International Relations</td>
+                                        <td>School of International Relations</td>
+                                        <td>L250</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="27000">£27,000 per year</td>
+                                        <td>93.2%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/international-relations/">View International Relations</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Mathematics</td>
+                                        <td>School of Mathematics and Statistics</td>
+                                        <td>G100</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="30300">£30,300 per year</td>
+                                        <td>96.3%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/mathematics/">View Mathematics</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Modern Languages</td>
+                                        <td>School of Modern Languages</td>
+                                        <td>R900</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="27000">£27,000 per year</td>
+                                        <td>88.9%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/modern-languages/">View Modern Languages</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Physics</td>
+                                        <td>School of Physics and Astronomy</td>
+                                        <td>F300</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="30300">£30,300 per year</td>
+                                        <td>94.1%</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/physics/">View Physics</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Philosophy</td>
+                                        <td>School of Philosophy, Anthropology and Film Studies</td>
+                                        <td>V500</td>
+                                        <td>4 years</td>
+                                        <td data-sort-value="27000">£27,000 per year</td>
+                                        <td>—</td>
+                                        <td><time datetime="2026-09-14">14 September 2026</time></td>
+                                        <td><a href="https://www.st-andrews.ac.uk/subjects/philosophy/">View Philosophy</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col col-12-lg col-12-xxs">
+                    <div class="footer-text">
+                        © 2026 The University of St Andrews is a charity registered in Scotland, No: SC013532
+                    </div>
+                    <div class="footer-links">
+                        <a href="/cookie-preferences">Cookie preferences</a>
+                        <a href="/accessibility-statement">Accessibility statement</a>
+                        <a href="/terms-and-conditions">Terms and conditions</a>
+                        <a href="/website-help">Website help</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
