@@ -1,7 +1,7 @@
 @use "../global-partials/mixins" as mixins;
 @use "../variables/main-colors" as colors;
 
-$article-font-family: "PT Sans", Helvetica, Arial, sans-serif;
+$article-font-family: "PT Sans", helvetica, arial, sans-serif;
 
 .blockquote {
 	display: flex;
@@ -31,6 +31,7 @@ $article-font-family: "PT Sans", Helvetica, Arial, sans-serif;
 			display: flex;
 			align-items: center;
 		}
+
 	.author {
 		font-size: 1rem;
 		font-style: normal;
@@ -51,7 +52,6 @@ $article-font-family: "PT Sans", Helvetica, Arial, sans-serif;
 			position: absolute;
 			left: 50%;
 			top: 50%;
-			-webkit-transform: translate(-50%, -50%);
 			transform: translate(-50%, -50%);
 		}
 	}
@@ -61,10 +61,11 @@ $article-font-family: "PT Sans", Helvetica, Arial, sans-serif;
 		border-left: 0;
 		margin: 0 auto;
 		padding-left: 10%;
+
 		@include mixins.responsive-font-size(1.2em, 0.05em, 36em, 75em);
 	}
 
-	@media (min-width: 576px) {
+	@media (width >= 576px) {
 		.author {
 			align-self: flex-end;
 		}
@@ -77,6 +78,7 @@ $article-font-family: "PT Sans", Helvetica, Arial, sans-serif;
 
 	.font-scale-2 {
 		line-height: inherit;
+
 		@include mixins.responsive-font-size(1.44em, 0.1225em, 36em, 75em);
 	}
 
@@ -98,7 +100,7 @@ $article-font-family: "PT Sans", Helvetica, Arial, sans-serif;
 		gap: 1.5rem;
 		align-items: start;
 		border: 0;
-		box-shadow: 0 18px 38px rgba(32, 32, 36, 0.08);
+		box-shadow: 0 18px 38px rgb(32 32 36 / 8%);
 		overflow: hidden;
 		min-height: 1px;
 
@@ -204,7 +206,7 @@ $article-font-family: "PT Sans", Helvetica, Arial, sans-serif;
 		grid-template-columns: 1fr;
 	}
 
-	@media (min-width: 991px) {
+	@media (width >= 991px) {
 		.testimonial-card {
 			grid-template-columns: 1fr auto;
 
