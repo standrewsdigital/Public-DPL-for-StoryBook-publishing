@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="../../scss-styles/main.scss">
+    <link rel="stylesheet" href="../../scss-styles/gallery.scss">
+
+    <script src="../../scripts/gallery.js" defer></script>
+</head>
+
+<body>
+<header class="container">
+    <div class="row">
+        <div class="col col-12-lg col-12-xxs header-content">
+            <img src="https://design.st-andrews.ac.uk/assets/images/university-of-st-andrews-logo-foundation.svg"
+                 alt="University of St Andrews Logo" class="logo">
+        </div>
+    </div>
+</header>
+
+<div class="pattern-wrapper">
+    <!-- begin gallery row -->
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-md main-content gallery-heading">
+                <h1>Image gallery</h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="pattern-wrapper">
+    <!-- begin gallery row -->
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-md main-content gallery-heading">
+                <h2>Title of gallery</h2>
+                <p>Single row gallery with captions</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="gallery single-gallery">
+        <div class="container">
+            <div class="row">
+                <div class="col col-4-md col-12-sm gallery-image-sm">
+                    <figure>
+                        <img class="image" src="../../assets/1280x853-7.jpg" alt="Image 1"/>
+                        <figcaption>The School of Computer Science is based at the North Haugh campus.</figcaption>
+                    </figure>
+                </div>
+                <div class="col col-4-md col-12-sm gallery-image-sm">
+                    <figure>
+                        <img class="image" src="../../assets/1280x853-8.jpg" alt="Image 2"/>
+                        <figcaption>The School's intimate size helps to foster a friendly and supportive staff and student community.</figcaption>
+                    </figure>
+                </div>
+                <div class="col col-4-md col-12-sm gallery-image-sm">
+                    <figure>
+                        <img class="image" src="../../assets/1280x853-9.jpg" alt="Image 3"/>
+                        <figcaption>North Haugh is a great place to get outside and enjoy the fresh air. </figcaption>
+                    </figure>
+                </div>
+
+                <dialog class="popup-image" closedby="any">
+                    <button class="btn btn-lg btn-primary close-dialog">Close <i class="fa fa-close"></i></button>
+
+                    <img src="" alt="">
+
+                    <div class="buttons">
+                        <button class="prev-button">
+                            <span class="material-icons-outlined">
+                                chevron_left
+                            </span>
+                        </button>
+                        <button class="next-button">
+                            <span class="material-icons-outlined">
+                                chevron_right
+                            </span>
+                        </button>
+                    </div>
+                </dialog>
+            </div>
+        </div>
+    </div>
+    <!-- End gallery row -->
+</div>
+
+<div class="pattern-wrapper">
+    <!-- begin gallery row -->
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-md main-content gallery-heading">
+                <h2>Title of gallery</h2>
+                <p>Multi-row gallery</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="pattern-wrapper">
+        <div class="gallery">
+            <div class="container">
+                <div class="row">
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-7.jpg" alt="Image 1"/>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-8.jpg" alt="Image 2"/>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-7.jpg" alt="Image 3"/>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-9.jpg" alt="Image 4"/>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-7.jpg" alt="Image 5"/>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-8.jpg" alt="Image 6"/>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-7.jpg" alt="Image 7"/>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-9.jpg" alt="Image 8"/>
+                        </figure>
+                    </div>
+
+                    <dialog class="popup-image" closedby="any">
+                        <div class="gallery-bg">
+                            <button class="btn btn-lg btn-primary close-dialog">Close <i class="fa fa-close"></i></button>
+
+                            <img src="" alt>
+
+                            <div class="buttons">
+                                <button class="prev-button">
+                                    <span class="material-icons-outlined">
+                                        chevron_left
+                                    </span>
+                                </button>
+                                <button class="next-button">
+                                    <span class="material-icons-outlined">
+                                        chevron_right
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </dialog>
+                </div>
+            </div>
+
+
+        </div>
+        <!-- End gallery row -->
+    </div>
+
+    <div class="pattern-wrapper">
+        <!-- begin gallery row -->
+        <div class="container">
+            <div class="row">
+                <div class="col col-12-md main-content gallery-heading">
+                    <h2>Title of gallery</h2>
+                    <p>With Download buttons</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="pattern-wrapper">
+        <div class="gallery">
+            <div class="container">
+                <div class="row">
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-7.jpg" alt="Image 1"/>
+                            <a class="btn" href="../../assets/1280x853-7.jpg" download>Download</a>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-8.jpg" alt="Image 2"/>
+                            <a class="btn" href="../../assets/1280x853-8.jpg" download>Download</a>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-7.jpg" alt="Image 3"/>
+                            <a class="btn" href="../../assets/1280x853-7.jpg" download>Download</a>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <img class="image" src="../../assets/1280x853-9.jpg" alt="Image 4"/>
+                            <a class="btn" href="../../assets/1280x853-9.jpg" download>Download</a>
+                        </figure>
+                    </div>
+
+                    <dialog class="popup-image" closedby="any">
+                        <button class="btn btn-lg btn-primary close-dialog">Close <i class="fa fa-close"></i></button>
+                        <img src="" alt="">
+                        <div class="buttons">
+                            <button class="prev-button">
+                                <span class="material-icons-outlined">
+                                    chevron_left
+                                </span>
+                            </button>
+                            <button class="next-button">
+                                <span class="material-icons-outlined">
+                                    chevron_right
+                                </span>
+                            </button>
+                        </div>
+                    </dialog>
+                </div>
+            </div>
+
+
+        </div>
+        <!-- End gallery row -->
+    </div>
+
+    <div class="pattern-wrapper">
+        <!-- begin gallery row -->
+        <div class="container">
+            <div class="row">
+                <div class="col col-12-md main-content gallery-heading">
+                    <h2>Title of gallery</h2>
+                    <p>Video gallery - No popup modal</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="pattern-wrapper">
+        <div class="gallery">
+            <div class="container">
+                <div class="row">
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <video controls loading="lazy">
+                                <source src="../../assets/video/cspp-short.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <video controls loading="lazy">
+                                <source src="../../assets/video/excel-short.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <video controls loading="lazy">
+                                <source src="../../assets/video/pass-the-cap-short.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                    </div>
+                    <div class="col col-3-md col-12-sm gallery-image-sm">
+                        <figure>
+                            <video controls loading="lazy">
+                                <source src="../../assets/video/study-short.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                    </div>
+
+                    <dialog class="popup-image" closedby="any">
+                        <img src="../../assets/1280x853-7.jpg">
+                        <div class="buttons">
+                            <button class="prev-button">
+                                <span class="material-icons-outlined">
+                                    chevron_left
+                                </span>
+                            </button>
+                            <button class="next-button">
+                                <span class="material-icons-outlined">
+                                    chevron_right
+                                </span>
+                            </button>
+                        </div>
+                    </dialog>
+                </div>
+            </div>
+        </div>
+        <!-- End gallery row -->
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-lg col-12-xxs">
+                <div class="footer-text">
+                    © 2024 The University of St Andrews is a charity registered in Scotland, No: SC013532
+                </div>
+                <div class="footer-links">
+                    <a href="/cookie-preferences">Cookie preferences</a>
+                    <a href="/accessibility-statement">Accessibility statement</a>
+                    <a href="/terms-and-conditions">Terms and conditions</a>
+                    <a href="/website-help">Website help</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+
+</html>

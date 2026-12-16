@@ -1,3 +1,3 @@
-@import "../scss-styles/variables/main-colors";
-@import "../scss-styles/mixins";
-@import "./components/alert";
+@use "variables/main-colors";
+@use "global-partials/_mixins";
+@use "components/_alert";

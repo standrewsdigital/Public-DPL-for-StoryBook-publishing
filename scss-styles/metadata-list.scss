@@ -1,0 +1,15 @@
+// Import only what's needed
+@use "sass:meta";
+@use "variables/main-colors";
+
+// Import only the icon mixin
+@mixin icon($content, $altText, $colour: main-colors.$dark-grey-2) {
+	content: $content / $altText;
+	font-family: 'Material Symbols Outlined';
+	font-feature-settings: 'liga';
+	-webkit-font-feature-settings: 'liga';
+	-moz-font-feature-settings: 'liga';
+	color: $colour;
+}
+
+@include meta.load-css("components/_metadata-list");

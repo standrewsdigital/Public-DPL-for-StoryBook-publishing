@@ -1,0 +1,45 @@
+// TILE
+.tile {
+  overflow: hidden; // keep the image + title neatly clipped
+
+  // IMAGE AREA (fixed ratio, image always fills width)
+  .image {
+    position: relative;
+    aspect-ratio: 3 / 2; // 360x240 look
+    width: 100%;
+    overflow: hidden;
+
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center;
+    }
+  }
+
+  // TITLE BAR
+  .title {
+    position: relative;
+    margin-top: -44px; // pull the bar up over the image
+    font-weight: 700;
+    line-height: 1.2;
+    z-index: 1; // ensure it sits above the image
+  }
+
+  // BODY CONTENT
+  .content {
+    color: #333;
+
+    p {
+      margin: 0;
+    }
+  }
+}
+
+/* If a tile has no .image, don’t pull the title up */
+.tile:not(:has(.image)) .title {
+  margin-top: 0;
+}

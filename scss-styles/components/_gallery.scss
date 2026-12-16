@@ -1,0 +1,104 @@
+@use '../variables/main-colors' as colors;
+
+.gallery {
+    figure {
+        margin: 0;
+    }
+
+    img,
+    video {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .gallery-thumbnail {
+        display: block;
+
+        &:focus-visible {
+            outline: 3px solid colors.$orange-primary;
+            outline-offset: 4px;
+        }
+    }
+
+    .gallery-image-sm img {
+        cursor: pointer;
+    }
+}
+
+.popup-image {
+    &::backdrop {
+        background-color: rgb(15 15 17 / 70%);
+    }
+
+    &:modal {
+        padding: 0;
+        border: 5px solid colors.$light-blue-25-tint;
+        border-radius: 10px;
+        box-shadow:
+            rgb(50 50 93 / 25%) 0 50px 100px -20px,
+            rgb(0 0 0 / 30%) 0 30px 60px -30px;
+        position: fixed;
+        overflow: hidden;
+        width: fit-content;
+        height: fit-content;
+        max-width: calc(100vw - 3rem);
+        max-height: calc(100vh - 3rem);
+    }
+
+    .close-dialog {
+        position: absolute;
+        top: 1rem;
+        left: 1rem;
+        z-index: 1;
+        border-radius: 10px;
+    }
+
+    .buttons {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 3%;
+
+        button {
+            color: colors.$white;
+            background-color: rgb(0 0 0 / 50%);
+            padding: 0.5rem;
+            border: 2px solid colors.$white;
+            border-radius: 50%;
+            cursor: pointer;
+
+            &:hover {
+                background-color: colors.$blue-primary;
+            }
+
+            &:focus {
+                outline: 3px solid colors.$orange-primary;
+                background-color: colors.$blue-25-shade;
+            }
+
+            .material-icons-outlined {
+                font-size: 2rem;
+                font-weight: bolder;
+            }
+        }
+    }
+
+    figure {
+        figcaption {
+            margin: 0.5rem;
+        }
+    }
+
+    img {
+        display: block;
+        width: auto;
+        height: auto;
+        max-width: calc(100vw - 3rem - 10px);
+        max-height: calc(100vh - 3rem - 50px);
+        object-fit: contain;
+    }
+}

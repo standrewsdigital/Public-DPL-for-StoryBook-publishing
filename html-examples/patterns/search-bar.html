@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search bar with section</title>
+    <link rel="stylesheet" href="../../scss-styles/main.scss">
+    <link rel="stylesheet" href="../../scss-styles/search-bar.scss">
+    <script src="../../scripts/main.js" defer></script>
+    <script src="../../scripts/search-bar.js" defer></script>
+    <script src="../../scripts/search-bar-results.js" defer></script>
+</head>
+
+<body>
+<!--Header-->
+<header class="container">
+    <div class="row">
+        <div class="col-12 header-content">
+            <img src="https://design.st-andrews.ac.uk/assets/images/university-of-st-andrews-logo-foundation.svg"
+                 alt="University of St Andrews Logo" class="logo">
+        </div>
+    </div>
+</header>
+
+
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm col-12-xxs">
+            <h1>Search bar</h1>
+            <h2>Search bar minimum</h2>
+        </div>
+    </div>
+</div>
+
+
+<!-- Begin pattern: search-bar //-->
+
+<div class="container">
+    <div class="row">
+        <div class="col col-12-xxl col-12-xl col-12-md col-12-sm col-12-xs col-12-xxs">
+            <form class="form-group" action="https://www.st-andrews.ac.uk/search" method="get" role="search">
+                <div class="input-group search-bar">
+                    <input
+                        class="search-box"
+                        id="default-search"
+                        required
+                        type="text"
+                        aria-label="Search the University website"
+                        maxlength="256"
+                        name="query"
+                        placeholder="Search the University website"
+                        autocomplete="off"
+                        autofocus
+                    >
+                    <button class="btn clear-icon" aria-label="Clear input">
+                        <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                    </button>
+
+                    <button class="btn" aria-label="Search">
+                        <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- End pattern: search-bar //-->
+
+
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm">
+            <h2>Search bar with autocomplete</h2>
+        </div>
+    </div>
+</div>
+
+
+<!-- Begin pattern: search-bar //-->
+<div class="container">
+    <div class="row">
+        <div class="col col-12-xxl col-12-xl col-12-md col-12-sm col-12-xs col-12-xxs">
+            <form class="form-group" action="" role="search">
+                <div class="input-group search-bar">
+                    <input
+                        class="search-box"
+                        id="default-search"
+                        required
+                        type="text"
+                        aria-label="Search the University website"
+                        maxlength="256"
+                        name="search"
+                        placeholder="Search the University website"
+                    >
+                    <button class="btn clear-icon" aria-label="Clear input">
+                        <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                    </button>
+                    <button class="btn" aria-label="Search">
+                        <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<!-- End pattern: search-bar //-->
+<!-- Page heading -->
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm">
+            <h2>Search banner</h2>
+        </div>
+    </div>
+</div>
+
+<section class="search-bar-banner bg-light-grey-1">
+    <div class="container">
+        <div class="row">
+            <div class="col col-8-md col-12-sm col-12-xs col-12-xxs">
+                <h2>News search</h2>
+                <p>Search through our entire news archive</p>
+                <form class="form-group" action="" role="search">
+                    <div class="input-group search-bar">
+                        <input
+                            class="search-box"
+                            id="default-search"
+                            required
+                            type="text"
+                            aria-label="Search the University website"
+                            maxlength="256"
+                            name="search"
+                            placeholder="Search the University website"
+                        >
+                        <button class="btn clear-icon" aria-label="Clear input">
+                            <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                        </button>
+                        <button class="btn" aria-label="Search">
+                            <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Page heading -->
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm">
+            <h2>Search banner (blue)</h2>
+        </div>
+    </div>
+</div>
+
+<section class="search-bar-banner bg-blue-primary">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-md col-12-sm col-12-xs col-12-xxs">
+                <h2>News search</h2>
+                <p>Search through our entire news archive</p>
+                <form class="form-group" action="" role="search">
+                    <div class="input-group search-bar">
+                        <input
+                            class="search-box"
+                            id="default-search"
+                            required
+                            type="text"
+                            aria-label="Search the University website"
+                            maxlength="256"
+                            name="search"
+                            placeholder="Search the University website"
+                        >
+                        <button class="btn clear-icon" aria-label="Clear input">
+                            <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                        </button>
+                        <button class="btn" aria-label="Search">
+                            <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm">
+            <h2>Search banner (constrained width)</h2>
+        </div>
+    </div>
+</div>
+
+<!-- Search box with section for banner - constrained -->
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm col-12-xs search-bar-banner bg-blue-primary">
+            <h2>News search</h2>
+            <p>Search through our entire news archive</p>
+            <form class="form-group" action="" role="search">
+                <div class="input-group search-bar">
+                    <input
+                        class="search-box"
+                        id="default-search"
+                        required
+                        type="text"
+                        aria-label="Search the University website"
+                        maxlength="256"
+                        name="search"
+                        placeholder="Search the University website"
+                    >
+                    <button class="btn clear-icon" aria-label="Clear input">
+                        <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                    </button>
+                    <button class="btn" aria-label="Search">
+                        <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm col-12-xs">
+            <h2>Search banner with additional links</h2>
+        </div>
+    </div>
+</div>
+
+<!-- Search banner with additional links -->
+<section class="search-bar-banner bg-light-grey-2">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-md col-12-sm col-12-xs">
+                <h2>News search</h2>
+                <p>Search through our entire news archive</p>
+                <form class="form-group" action="" role="search">
+                    <div class="input-group search-bar">
+                        <input
+                            class="search-box filter-input"
+                            id="default-search"
+                            required
+                            type="text"
+                            aria-label="Search the University website"
+                            maxlength="256"
+                            name="search"
+                            placeholder="Search the University website"
+                        >
+                        <button class="btn clear-icon" aria-label="Clear input">
+                            <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                        </button>
+                        <button class="btn" aria-label="Search">
+                            <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                        </button>
+                    </div>
+                </form>
+                <ul class="horizontal-list">
+                    <li><a href="#">Advanced search</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Search banner with additional links - blue background  -->
+<section class="search-bar-banner bg-blue-primary">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-md col-12-sm col-12-xs">
+                <h2>News search</h2>
+                <p>Search through our entire news archive</p>
+                <form class="form-group" action="" role="search">
+                    <div class="input-group search-bar">
+                        <input
+                            class="search-box filter-input"
+                            id="default-search"
+                            required
+                            type="text"
+                            aria-label="Search the University website"
+                            maxlength="256"
+                            name="search"
+                            placeholder="Search the University website"
+                        >
+                        <button class="btn clear-icon" aria-label="Clear input">
+                            <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                        </button>
+                        <button class="btn" aria-label="Search">
+                            <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                        </button>
+                    </div>
+                </form>
+                <ul class="horizontal-list">
+                    <li><a href="#">Advanced search</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm col-12-xs">
+            <h2>Search banner with additional grouped links</h2>
+        </div>
+    </div>
+</div>
+
+<!-- Search banner with additional grouped links -->
+<section class="search-bar-banner bg-light-grey-1">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-md col-12-sm col-12-xs col-12-xxs">
+                <h2>News search</h2>
+                <p>Search through our entire news archive</p>
+                <form class="form-group" action="" role="search">
+                    <div class="input-group search-bar">
+                        <input
+                            class="search-box filter-input"
+                            id="default-search"
+                            required
+                            type="text"
+                            aria-label="Search the University website"
+                            maxlength="256"
+                            name="search"
+                            placeholder="Search the University website"
+                        >
+                        <button class="btn clear-icon" aria-label="Clear input">
+                            <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                        </button>
+                        <button class="btn" aria-label="Search">
+                            <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                        </button>
+                    </div>
+                </form>
+                <!-- Begin pattern: horizontal-list //-->
+
+                <ul class="horizontal-list">
+                    <li><a href="#">Upcoming events</a></li>
+                    <li><a href="#">Today</a></li>
+                    <li><a href="#">This week</a></li>
+                    <li><a href="#">This month</a></li>
+                    <li><a href="#">All events</a></li>
+
+                    <li class="dropdown-wrapper hover-drop-list down">
+                        <button class="btn grey toggle-sublist" aria-controls="more-options" data-toggle="drop" aria-haspopup="true" aria-expanded="true">
+                            More options</button>
+
+                        <ul class="sublist drop-content" aria-labelledby="drop-primary">
+                            <li><a href="#">Events open to the public</a></li>
+                            <li><a href="#">Events for staff and students</a></li>
+                            <li><a href="#">Lectures</a></li>
+                            <li><a href="#">Seminars</a></li>
+                            <li><a href="#">Workshops</a></li>
+                            <li><a href="#">Chaplaincy events</a></li>
+                            <li><a href="#">Music events</a></li>
+                            <li><a href="#">Museum events</a></li>
+                            <li><a href="#">Theatre events</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Page heading -->
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm col-12-xxs">
+            <h2>Course search</h2>
+            <p>Search for all the courses we offer</p>
+        </div>
+    </div>
+</div>
+
+<!--Drop-down HTML-->
+<section class="search-bar-banner bg-light-grey-1">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-md col-12-sm col-12-xs col-12-xxs">
+                <h2>Course search as listing</h2>
+                <p>Search through our entire course catalog</p>
+                <form class="form-group" role="search" action="">
+                    <div class="input-group search-bar">
+                        <input
+                            class="search-box filter-input filter-list"
+                            name="q"
+                            id="search-list"
+                            required
+                            type="text"
+                            aria-label="Search courses (List)"
+                            maxlength="256"
+                            placeholder="Search courses (List)"
+                        >
+                        <button class="btn clear-icon" aria-label="Clear input">
+                            <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                        </button>
+                        <button class="btn" aria-label="Search">
+                            <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Results Container for LIST format -->
+                <div id="results-container-list" class="results-container mt-2xl" aria-live="polite">
+                    <div class="columns">
+                        <div class="column col col-6-sm col-12-xs">
+                            <h2 id="undergrad-title-list" style="display: none;">Undergraduate Courses (List)</h2>
+                            <ul id="undergraduate-courses-list" class="course-list"></ul>
+                        </div>
+                        <div class="column col col-6-sm col-12-xs">
+                            <h2 id="postgrad-title-list" style="display: none;">Postgraduate Courses (List)</h2>
+                            <ul id="postgraduate-courses-list" class="course-list"></ul>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Page heading -->
+<div class="container">
+    <div class="row">
+        <div class="col col-8-md col-12-sm">
+            <h2>Search banner with tag buttons</h2>
+        </div>
+    </div>
+</div>
+
+<!--HTML Buttons-->
+<section class="search-bar-banner bg-light-grey-1">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-md col-12-sm col-12-xs col-12-xxs">
+                <h2>Course search bar with buttons</h2>
+                <p>Search through our entire course catalog</p>
+
+                <!-- Search Bar 2 (Filters Buttons) -->
+                <form class="form-group" role="search" action="">
+                    <div class="input-group search-bar">
+                        <input
+                            class="search-box filter-input filter-buttons"
+                            id="search-buttons"
+                            required
+                            type="text"
+                            aria-label="Search courses (Buttons)"
+                            name="q"
+                            maxlength="256"
+                            placeholder="Search courses (Buttons)"
+                        >
+                        <button class="btn clear-icon" aria-label="Clear input">
+                            <span class="material-icons-outlined" aria-hidden="true">clear</span>
+                        </button>
+                        <button class="btn" aria-label="Search">
+                            <span class="search-icon material-icons-outlined" aria-hidden="true">search</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Results Container for BUTTON format -->
+                <div id="results-container-buttons" class="results-container mt-2xl" aria-live="polite">
+                    <div class="columns">
+                        <div class="column">
+                            <h2 id="undergrad-title-buttons" style="display: none;">Undergraduate Courses (Buttons)</h2>
+                            <div id="undergraduate-courses-buttons" class="course-button-wrapper"></div>
+                        </div>
+                        <div class="column">
+                            <h2 id="postgrad-title-buttons" style="display: none;">Postgraduate Courses (Buttons)</h2>
+                            <div id="postgraduate-courses-buttons" class="course-button-wrapper"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- </div> -->
+</section>
+
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col col-12-lg col-12-xxs">
+                <div class="footer-text">
+                    © 2026 The University of St Andrews is a charity registered in Scotland, No: SC013532
+                </div>
+                <div class="footer-links">
+                    <a href="/cookie-preferences">Cookie preferences</a>
+                    <a href="/accessibility-statement">Accessibility statement</a>
+                    <a href="/terms-and-conditions">Terms and conditions</a>
+                    <a href="/website-help">Website help</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

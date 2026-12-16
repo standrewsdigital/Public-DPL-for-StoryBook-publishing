@@ -1,3 +1,4 @@
-@import "./variables/main-colors";
-@import "./components/bubble";
-@import "./bg-colors";
+@use "variables/main-colors";
+@use "variables/breakpoints";
+@use "global-partials/_bg-colors";
+@use "components/_bubble";

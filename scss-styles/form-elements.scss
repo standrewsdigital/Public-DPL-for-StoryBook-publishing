@@ -1,2 +1,3 @@
-@import "./variables/main-colors";
-@import "./components/form-elements";
+@use "variables/main-colors";
+@use "components/_form-elements";
+@use "components/_alert";

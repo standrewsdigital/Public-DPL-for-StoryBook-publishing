@@ -1,0 +1,7 @@
+// Import only what's needed
+@use "variables/main-colors";
+
+// Import font family variable
+$page-font-family: 'PT Sans', Helvetica, Arial, sans-serif;
+
+@use "components/_pagination";
