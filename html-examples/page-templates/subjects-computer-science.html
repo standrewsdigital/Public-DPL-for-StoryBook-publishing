@@ -2,14 +2,20 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Subjects - Computer Science</title>
 <!--  <link rel="stylesheet" href="https://www.st-andrews.ac.uk/~cdn/dpl/new/1.5.2/all-css.css">-->
   <link rel="stylesheet" href="../../scss-styles/all-css.scss">
 
+  <link rel="stylesheet" href="../../scss-styles/popup-modal.scss">
+  <link rel="stylesheet" href="../../scss-styles/gallery.scss">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Icons+Outlined">
+  <script src="../../scripts/modal.js" type="module"></script>
+  <script src="../../scripts/gallery.js" defer></script>
   <script src="../../scripts/tabs.js" defer></script>
   <script src="../../scripts/popover-transcript.js" defer></script>
 </head>
-<body>
+<body class="popup-modal-redesign">
 
 <header>
   <div class="container">
@@ -74,7 +80,7 @@
           <div class="col col-12-md col-12-xxs">
             <div id="d.en.336779" class="content-section">
               <p class="lead">The University of St Andrews School of Computer Science champions ethical, sustainable, transparent, and human-centred approaches to computing. As technology, including artificial intelligence, grows more influential, so does the responsibility to use it well.</p>
-              <p><a class="btn blue lg action" href="#open-modal">Register your interest</a></p>
+              <p><a class="btn blue lg action" href="#open-modal" aria-haspopup="dialog" aria-controls="registration-dialog">Register your interest</a></p>
               <p>With us, you'll develop independent and critical thought valued by employers, gain the insight to ask tough questions, make informed decisions, and use teamwork to build solutions that benefit society.</p>
               <p>The University of St Andrews School of Computer Science offers:</p>
               <ul>
@@ -480,100 +486,97 @@
     </div>
 
 
-    <section class="content-section">
+    <section class="content-section" aria-labelledby="facilities-title">
+      <div class="container">
+        <div class="row">
+          <div class="col col-12-xxs main-content gallery-heading">
+            <h2 id="facilities-title">Computer Science's facilities and learning environment</h2>
+            <p>Illustrative photos from Unsplash. These images do not show St Andrews facilities.</p>
+          </div>
+        </div>
+      </div>
       <div class="gallery">
-
-
-        <h2>Computer Science's facilities and learning environment</h2>
-
-
-
-
-
-        <div class="lightbox_gallery_images">
-
-
-          <figure>
-            <a href="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=954c3ef46ecfd25aa5d00316d5d0056fd9e3c1e0#0" data-lightbox="na" data-title="The School of Computer Science is based at the North Haugh campus.">
-              <img class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=954c3ef46ecfd25aa5d00316d5d0056fd9e3c1e0#0" alt="The School of Computer Science building.">
-            </a>
-            <figcaption>
-              The School of Computer Science is based at the North Haugh campus.
-            </figcaption>
-          </figure>
-
-
-          <figure>
-            <a href="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=0679f114beeefa50c1ee8eba895cfa8758f8e354#1" data-lightbox="na" data-title="The School's intimate size helps to foster a friendly and supportive staff and student community. ">
-              <img class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=0679f114beeefa50c1ee8eba895cfa8758f8e354#1" alt="">
-            </a>
-            <figcaption>
-              The School's intimate size helps to foster a friendly and supportive staff and student community.
-            </figcaption>
-          </figure>
-
-
-          <figure>
-            <a href="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=baec350edf914c66632db4628849775e50ac2cea#2" data-lightbox="na" data-title="North Haugh is a great place to get outside and enjoy the fresh air.">
-              <img class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=baec350edf914c66632db4628849775e50ac2cea#2" alt="Computer Science is part of the North Haugh campus.">
-            </a>
-            <figcaption>
-              North Haugh is a great place to get outside and enjoy the fresh air.
-            </figcaption>
-          </figure>
-
-
-          <figure>
-            <a href="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=d0c1eccabe412fb614b26c8244266c432106380d#3" data-lightbox="na" data-title="Teamwork and collaboration are built into your studies.">
-              <img class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=d0c1eccabe412fb614b26c8244266c432106380d#3" alt="Computer Science students in the Jack Cole building at North Haugh.">
-            </a>
-            <figcaption>
-              Teamwork and collaboration are built into your studies.
-            </figcaption>
-          </figure>
-
-
-          <figure>
-            <a href="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=0adacf421346c9e3f4716273139facbc488a3763#4" data-lightbox="na" data-title="You'll be working with fascinating people from all around the world.">
-              <img class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=0adacf421346c9e3f4716273139facbc488a3763#4" alt="Students during a class in the Computer Science labs.">
-            </a>
-            <figcaption>
-              You'll be working with fascinating people from all around the world.
-            </figcaption>
-          </figure>
-
-
-          <figure>
-            <a href="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=b6f92f43a1aa1717781ea95a97b5bfae771455d7#5" data-lightbox="na" data-title="Lectures are another way we learn together.">
-              <img class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=b6f92f43a1aa1717781ea95a97b5bfae771455d7#5" alt="Lecturer in computer sciences lecture">
-            </a>
-            <figcaption>
-              Lectures are another way we learn together.
-            </figcaption>
-          </figure>
-
-
-          <figure>
-            <a href="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=7aa97e49fe0219dfac6ae85ff0948dc69b81ce25#6" data-lightbox="na" data-title="Celebrating each other's success at a School open day. ">
-              <img class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=7aa97e49fe0219dfac6ae85ff0948dc69b81ce25#6" alt="Research projects being presented at a School open day.">
-            </a>
-            <figcaption>
-              Celebrating each other's success at a School open day.
-            </figcaption>
-          </figure>
-
-
-          <figure>
-            <a href="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=c42e09d83b0bbebd77e5a49958ec39e8171f44c9#7" data-lightbox="na" data-title="The beach and green areas are close by when you need space to think.">
-              <img class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://t4dev.st-andrews.ac.uk/terminalfour/SiteManager?ctfn=download&amp;fnno=60&amp;ceid=c42e09d83b0bbebd77e5a49958ec39e8171f44c9#7" alt="Students at the North Haugh can make the most of the beach and green spaces.">
-            </a>
-            <figcaption>
-              The beach and green areas are close by when you need space to think.
-            </figcaption>
-          </figure>
-
-
-
+        <div class="container">
+          <div class="row">
+            <div class="col col-12-xxs col-6-sm col-3-md gallery-image-sm">
+              <figure>
+                <img class="image" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1000" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover;"
+                     alt="Close-up of chips and copper traces on a circuit board" role="button" tabindex="0" aria-haspopup="dialog"
+                     aria-label="Enlarge photo 1 of 8: Close-up of chips and copper traces on a circuit board">
+                <figcaption>Computer hardware and architecture</figcaption>
+              </figure>
+            </div>
+            <div class="col col-12-xxs col-6-sm col-3-md gallery-image-sm">
+              <figure>
+                <img class="image" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1000" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover;"
+                     alt="A team gathered around a table with laptops" role="button" tabindex="0" aria-haspopup="dialog"
+                     aria-label="Enlarge photo 2 of 8: A team gathered around a table with laptops">
+                <figcaption>Working on a team project</figcaption>
+              </figure>
+            </div>
+            <div class="col col-12-xxs col-6-sm col-3-md gallery-image-sm">
+              <figure>
+                <img class="image" src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=1000" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover;"
+                     alt="Green characters displayed on a laptop in a dark room" role="button" tabindex="0" aria-haspopup="dialog"
+                     aria-label="Enlarge photo 3 of 8: Green characters displayed on a laptop in a dark room">
+                <figcaption>Exploring computer security</figcaption>
+              </figure>
+            </div>
+            <div class="col col-12-xxs col-6-sm col-3-md gallery-image-sm">
+              <figure>
+                <img class="image" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1000" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover;"
+                     alt="Network cables connected to racks of equipment" role="button" tabindex="0" aria-haspopup="dialog"
+                     aria-label="Enlarge photo 4 of 8: Network cables connected to racks of equipment">
+                <figcaption>Networks and infrastructure</figcaption>
+              </figure>
+            </div>
+            <div class="col col-12-xxs col-6-sm col-3-md gallery-image-sm">
+              <figure>
+                <img class="image" src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1000" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover;"
+                     alt="Colour-coded source code in an editor" role="button" tabindex="0" aria-haspopup="dialog"
+                     aria-label="Enlarge photo 5 of 8: Colour-coded source code in an editor">
+                <figcaption>Writing software</figcaption>
+              </figure>
+            </div>
+            <div class="col col-12-xxs col-6-sm col-3-md gallery-image-sm">
+              <figure>
+                <img class="image" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover;"
+                     alt="A hand pointing to a laptop screen" role="button" tabindex="0" aria-haspopup="dialog"
+                     aria-label="Enlarge photo 6 of 8: A hand pointing to a laptop screen">
+                <figcaption>Reviewing work together</figcaption>
+              </figure>
+            </div>
+            <div class="col col-12-xxs col-6-sm col-3-md gallery-image-sm">
+              <figure>
+                <img class="image" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1000" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover;"
+                     alt="Two people examining a desktop monitor together" role="button" tabindex="0" aria-haspopup="dialog"
+                     aria-label="Enlarge photo 7 of 8: Two people examining a desktop monitor together">
+                <figcaption>Solving problems in pairs</figcaption>
+              </figure>
+            </div>
+            <div class="col col-12-xxs col-6-sm col-3-md gallery-image-sm">
+              <figure>
+                <img class="image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover;"
+                     alt="Glass-walled workspaces beside a wide corridor" role="button" tabindex="0" aria-haspopup="dialog"
+                     aria-label="Enlarge photo 8 of 8: Glass-walled workspaces beside a wide corridor">
+                <figcaption>Shared working spaces</figcaption>
+              </figure>
+            </div>
+            <dialog class="popup-image" closedby="any" aria-label="Computer Science facilities and learning environment">
+              <div class="gallery-bg">
+                <button type="button" class="btn btn-lg btn-primary close-dialog" autofocus>Close</button>
+                <img alt="">
+                <div class="buttons">
+                  <button type="button" class="prev-button" aria-label="Previous photo">
+                    <span class="material-icons-outlined" aria-hidden="true">chevron_left</span>
+                  </button>
+                  <button type="button" class="next-button" aria-label="Next photo">
+                    <span class="material-icons-outlined" aria-hidden="true">chevron_right</span>
+                  </button>
+                </div>
+              </div>
+            </dialog>
+          </div>
         </div>
       </div>
     </section>
@@ -590,7 +593,7 @@
           <div class="col col-8-lg col-12-xxs">
             <p>Think critically, create responsibly, and innovate boldly.</p>
             <p>Together, we'll shape technology that truly matters.</p>
-            <p><a class="btn lg action" href="#open-modal" type="button">Register your interest</a></p>
+            <p><a class="btn lg action" href="#open-modal" aria-haspopup="dialog" aria-controls="registration-dialog">Register your interest</a></p>
             <p><strong>Email</strong>: <a href="mailto:cs-enquiries@st-andrews.ac.uk">cs-enquiries@st-andrews.ac.uk</a><br><strong>Phone</strong>: <a href="tel:+441334461631">+44 (0)1334 461631</a></p>
             <p>School of Computer Science<br>Jack Cole Building<br>North Haugh<br>St Andrews, KY16 9SX</p>
           </div>
@@ -602,36 +605,20 @@
       </div>
     </section>
 
-    <style>
-      .content-modal {
-        &::backdrop {
-          background-color: rgba(15, 15, 17, 0.7);
-        }
+    <dialog id="registration-dialog" class="content-modal bg-white border-mid radius-lg drop-shadow noto-sans"
+            data-link="#open-modal" aria-labelledby="registration-title" closedby="any">
+      <header class="popup-modal-redesign-dialog-header p-lg justify-between items-start">
+        <h2 id="registration-title" class="popup-modal-redesign-dialog-title m-0">Register your interest</h2>
+        <button type="button" class="btn grey close-dialog" aria-label="Close dialog" autofocus>
+          <span class="material-icons-outlined" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="popup-modal-redesign-dialog-body p-lg">
+        <p>Register your details with us and we will send you more information about programmes at the University of St&nbsp;Andrews.</p>
+        <p>The information collected in this form will be held and used only in the ways outlined in the University's <a href="https://www.st-andrews.ac.uk/terms/data-protection/">privacy and data protection policies and notices</a>.</p>
 
-        &:modal {
-          text-align: left;
-          border: 5px solid #0071b3;
-          border-radius: 10px;
-          box-shadow: rgba(50, 50, 93, 0.25) 0 50px 100px -20px, rgba(0, 0, 0, 0.3) 0 30px 60px -30px;
-          width: 100%;
-          max-width: 1250px;
-        }
-
-        iframe {
-          border: none;
-        }
-      }
-
-    </style>
-
-
-    <dialog class="content-modal" data-link="#open-modal" role="dialog" closedby="any">
-      <button class="btn btn-lg btn-primary close-dialog">Close <i class="fa fa-close"></i></button>
-      <h2>Register your interest</h2>
-      <p>Register your details with us and we will send you more information about programmes at the University of St&nbsp;Andrews.</p>
-      <p>The information collected in this form will be held and used only in the ways outlined in the University's <a href="https://www.st-andrews.ac.uk/terms/data-protection/">privacy and data protection policies and notices</a>.</p>
-
-      <iframe src="https://app.geckoform.com/public/#/iframe/21FO00krsnz4fz00fjulu0zc37?origin=https://www.st-andrews.ac.uk&amp;level_of_study=Masters&amp;pgt_programme_list=Data-Intensive%20Analysis%20MSc" id="gecko-form-iframe-embed-21FO00krsnz4fz00fjulu0zc37" width="100%" height="795px" seamless="" title="GeckoForm Form Embed" style="height: 795px;" data-gtm-yt-inspected-9413523_49="true" data-gtm-yt-inspected-53="true" data-gtm-yt-inspected-48="true"></iframe>
+        <iframe src="https://app.geckoform.com/public/#/iframe/21FO00krsnz4fz00fjulu0zc37?origin=https://www.st-andrews.ac.uk&amp;level_of_study=Masters&amp;pgt_programme_list=Data-Intensive%20Analysis%20MSc" id="gecko-form-iframe-embed-21FO00krsnz4fz00fjulu0zc37" width="100%" height="795" title="Register your interest in Computer Science" style="border: 0;"></iframe>
+      </div>
     </dialog>
 
   <footer>
@@ -654,44 +641,14 @@
 
 
     <script>
-      document.addEventListener('DOMContentLoaded', (event) => {
-        const openPopupButtons = Array.from(document.querySelectorAll('a[href^="#open-modal"]'));
-        // Track which dialogs have been initialised once per page load
-        const initialisedDialogs = new WeakSet();
-        function closeDialog(dialog) {
-          dialog.close();
+      // Forward keyboard activation to the gallery's existing image click handler.
+      document.querySelector('.gallery').addEventListener('keydown', (event) => {
+        if (event.defaultPrevented || !event.target.matches('.gallery-image-sm img[role="button"]')) return;
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          if (!event.repeat) event.target.click();
         }
-        openPopupButtons.forEach((element) => {
-          const relatedPopup = document.querySelector(`dialog[data-link="${element.getAttribute('href')}"]`);
-          if (!relatedPopup)
-            return;
-          element.addEventListener('click', (e) => {
-            e.preventDefault();
-            relatedPopup.showModal();
-          });
-          // Check if the dialog has already been processed when multiple links point to the same dialog
-          // We don't want to attach the listeners again
-          if (initialisedDialogs.has(relatedPopup))
-            return;
-          initialisedDialogs.add(relatedPopup);
-          const closePopupButton = relatedPopup.querySelector('.close-dialog');
-          if (!closePopupButton) {
-            console.error(`Missing close button in the dialog element for ${element}`);
-          }
-          else {
-            closePopupButton.addEventListener('click', () => {
-              closeDialog(relatedPopup);
-            });
-          }
-        });
       });
-
     </script>
-
-    <!--          </div>
-          </div>
-      </div> -->
-
-
 </body>
 </html>
