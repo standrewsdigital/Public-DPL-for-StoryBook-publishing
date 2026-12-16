@@ -10,15 +10,16 @@ footer {
   border-top: 1px solid #6a6a6b;
   background-color: $footer-background;
   color: $footer-text-color;
-  padding: calc(1vw + 1rem) 0 calc(1vw + 1rem) 0;
+  padding: calc(1vw + 1rem) 0;
   font-family: var(--page-font-family);
   font-size: 18px;
   text-align: left;
   line-height: 1.5;
   width: 100%;
+  margin-block-start: 2rem;
 
   .footer-text {
-    width:90%;
+    width: 90%;
     margin-bottom: 0.5rem;
     margin-top: 0.5rem;
   }
@@ -31,7 +32,8 @@ footer {
       text-decoration: underline;
       white-space: nowrap; // Prevent individual links from wrapping
 
-      &:hover, &:focus {
+      &:hover,
+      &:focus {
         text-decoration: none;
       }
     }
@@ -40,7 +42,7 @@ footer {
 
 // Responsive typography
 @include mixins.respond-to(sm) {
-  .footer {
+  footer {
     font-size: 16px;
   }
 }

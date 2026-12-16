@@ -1,20 +1,25 @@
+@use "../variables/main-colors" as colours;
+
 // navbox
 .navbox {
   display: block; // because it's an <a>
   overflow: hidden; // keep image neatly clipped
   margin-bottom: 1rem;
-
   text-decoration: none; // remove underline
   color: inherit; // don't force link blue
-  background: #ffffff;
+  background: colours.$white;
   border: 1px solid #d8d8d8;
 
   &:hover {
     text-decoration: none;
   }
 
+  &:focus {
+    text-decoration: none;
+  }
+
   &:focus-visible {
-    outline: 3px solid currentColor;
+    outline: 3px solid colours.$orange-primary;
     outline-offset: 3px;
   }
 
@@ -43,7 +48,6 @@
     font-weight: 700;
     line-height: 1.5;
     z-index: 1;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -77,14 +81,14 @@
   }
 
   // Only pull the title up when there is an image
-  &.navbox--has-image {
+  &.navbox-has-image {
     .navbox-title {
       margin-top: -44px; // pull bar up over the image
     }
   }
 
   // No image: title should sit normally
-  &.navbox--no-image {
+  &.navbox-no-image {
     .navbox-title {
       margin-top: 0;
     }

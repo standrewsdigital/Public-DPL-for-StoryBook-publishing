@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup modal redesign</title>
+    <link rel="stylesheet" href="../../scss-styles/main.scss">
+    <link rel="stylesheet" href="../../scss-styles/popup-modal.scss">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <script src="../../scripts/modal.js" type="module" defer></script>
+</head>
+<body class="popup-modal-redesign">
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col col-12-xxs">
+                    <div class="header-content">
+                        <img src="https://design.st-andrews.ac.uk/assets/images/university-of-st-andrews-logo-foundation.svg"
+                            alt="University of St Andrews Logo" class="logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="popup-modal-redesign-hero bg-light-blue-light-bg py-2xl">
+            <div class="container">
+                <div class="row">
+                    <div class="col col-12-xxs col-7-md">
+                        <p class="font-weight-bold text-blue-primary">POSTGRADUATE STUDY AT ST ANDREWS</p>
+                        <h1 class="mb-sm">Make room for what comes next</h1>
+                        <p class="lead">Find a postgraduate community that helps you turn curiosity into impact.</p>
+                        <p>Explore a place shaped by close academic support, inspiring surroundings and ideas that reach beyond the classroom.</p>
+                        <p class="mt-lg">
+                            <a class="btn lg action" href="#open-modal-prospectus">Request a prospectus</a>
+                            <a class="btn lg action" href="#open-modal-study">Explore study options</a>
+                        </p>
+                    </div>
+                    <aside class="col col-12-xxs col-5-md bg-white border-light radius-lg p-lg">
+                        <h2 class="mb-sm">A place to thrive</h2>
+                        <p>Build your expertise in a close-knit community with the space and support to do your best work.</p>
+                        <ul>
+                            <li>Learn with leading researchers</li>
+                            <li>Join a welcoming global community</li>
+                            <li>Shape the next step in your career</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="container py-xl">
+            <div class="row">
+                <div class="col col-12-xxs text-center">
+                    <h2>Start with a conversation</h2>
+                    <p>Choose an option to see how a modal can present focused, helpful information.</p>
+                    <a class="btn lg action" href="#open-modal-prospectus">Get a prospectus</a>
+                </div>
+            </div>
+        </section>
+
+        <dialog class="content-modal bg-white border-mid radius-lg drop-shadow noto-sans"
+            data-link="#open-modal-prospectus"
+            role="dialog"
+            aria-labelledby="prospectus-modal-title"
+            closedby="any">
+            <header class="popup-modal-redesign-dialog-header p-lg justify-between items-start">
+                <h3 id="prospectus-modal-title" class="popup-modal-redesign-dialog-title m-0">Request a postgraduate prospectus</h3>
+                <button type="button" class="btn grey close-dialog" aria-label="Close dialog" autofocus>
+                    <span class="material-icons-outlined" aria-hidden="true">close</span>
+                </button>
+            </header>
+            <div class="popup-modal-redesign-dialog-body p-lg">
+                <p>Get a closer look at postgraduate study at St Andrews.</p>
+                <p>Our prospectus brings together programme information, student stories and practical guidance to help you decide what comes next.</p>
+                <p>To request a copy, contact our admissions team at <a href="mailto:study@st-andrews.ac.uk">study@st-andrews.ac.uk</a>.</p>
+            </div>
+        </dialog>
+
+        <dialog class="content-modal bg-white border-mid radius-lg drop-shadow noto-sans"
+            data-link="#open-modal-study"
+            role="dialog"
+            aria-labelledby="study-modal-title"
+            closedby="any">
+            <header class="popup-modal-redesign-dialog-header p-xl justify-between items-start">
+                <h3 id="study-modal-title" class="popup-modal-redesign-dialog-title m-0">Explore postgraduate study</h3>
+                <button type="button" class="btn grey close-dialog" aria-label="Close dialog" autofocus>
+                    <span class="material-icons-outlined" aria-hidden="true">close</span>
+                </button>
+            </header>
+            <div class="popup-modal-redesign-dialog-body p-xl">
+                <p>Browse our taught and research programmes, compare subject areas and find the right contact for your questions.</p>
+                <p><a href="https://www.st-andrews.ac.uk/subjects/">View postgraduate subjects at St Andrews</a></p>
+            </div>
+        </dialog>
+    </main>
+</body>
+</html>

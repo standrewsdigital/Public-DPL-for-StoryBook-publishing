@@ -32,7 +32,7 @@ export const createNavbox = ({
   if (isRounded) navbox.classList.add('radius-md');
 
   if (image && image !== "") {
-    navbox.classList.add('navbox--has-image');
+    navbox.classList.add('navbox-has-image');
     const navboxImageWrapper = document.createElement('div');
     navboxImageWrapper.classList.add('navbox-image');
 
