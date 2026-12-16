@@ -81,7 +81,7 @@
   }
 
   /* Small screens: wrap tabs cleanly */
-  @media (max-width: 520px) {
+  @media (width <= 520px) {
     .tabs-list { flex-wrap: wrap; gap: .5rem 1rem; }
     .tabs-tab::after { bottom: -0.22rem; }
   }
